@@ -1,0 +1,569 @@
+/* =========================
+   GLOBAL
+========================= */
+
+.dashboard {
+    min-height: 100vh;
+    background: #f5f6fc;
+}
+
+/* =========================
+   AUTHENTICATION
+========================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #151b3d, #5145a5);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+}
+
+.auth-card h1 {
+    color: #5145a5;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 16px 0 8px;
+    color: #34364b;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e0e1eb;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    background: #fff;
+    transition: 0.2s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #6254c7;
+    box-shadow: 0 0 0 3px rgba(98,84,199,0.1);
+}
+
+form button,
+.add-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 9px;
+    background: #5145a5;
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+form button:hover,
+.add-btn:hover {
+    background: #3e3487;
+    transform: translateY(-1px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 24px;
+    color: #777;
+    font-size: 14px;
+}
+
+.auth-footer a,
+.back-link {
+    color: #5145a5;
+    font-weight: 600;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #c0392b;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    min-height: 75px;
+    background: white;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.04);
+    border-bottom: 1px solid #eeeef5;
+}
+
+.navbar h2 {
+    color: #5145a5;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.7px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 14px;
+    color: #55566b;
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    border: none;
+    background: #fff0f0;
+    color: #c0392b;
+    padding: 11px 16px;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.logout-btn:hover {
+    background: #ffe0e0;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-content {
+    max-width: 1350px;
+    margin: 40px auto;
+    padding: 0 30px;
+}
+
+.page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.page-heading h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #20243a;
+    font-weight: 750;
+}
+
+.page-heading p {
+    color: #85869a;
+    font-size: 14px;
+}
+
+.page-heading .add-btn {
+    width: auto;
+    margin: 0;
+    padding: 14px 23px;
+    box-shadow: 0 5px 12px rgba(81,69,165,0.2);
+}
+
+/* =========================
+   STATISTICS CARDS
+========================= */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #eeeef5;
+    box-shadow: 0 4px 18px rgba(31,35,65,0.035);
+    transition: 0.25s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(31,35,65,0.08);
+}
+
+.stat-card svg {
+    color: #5145a5;
+    background: #f0edff;
+    padding: 8px;
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+    margin-bottom: 16px;
+}
+
+.stat-card p {
+    color: #85869a;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.stat-card h2 {
+    margin-top: 9px;
+    font-size: 30px;
+    color: #20243a;
+}
+
+/* =========================
+   APPLICATIONS SECTION
+========================= */
+
+.applications-section {
+    background: white;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #eeeef5;
+    box-shadow: 0 4px 18px rgba(31,35,65,0.035);
+}
+
+.applications-section h2 {
+    margin-bottom: 22px;
+    font-size: 20px;
+    color: #25263b;
+}
+
+/* =========================
+   SEARCH AND FILTER
+========================= */
+
+.filter-container {
+    display: flex;
+    gap: 14px;
+    margin: 20px 0 25px;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fafaff;
+    border: 1px solid #e3e3ed;
+    border-radius: 9px;
+    padding: 0 13px;
+    flex: 1;
+    min-width: 220px;
+    transition: 0.2s;
+}
+
+.search-box svg {
+    color: #85869a;
+    flex-shrink: 0;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 13px 0;
+    width: 100%;
+    background: transparent;
+    font-size: 13px;
+}
+
+.search-box:focus-within {
+    border-color: #6254c7;
+    box-shadow: 0 0 0 3px rgba(98,84,199,0.08);
+}
+
+.filter-container select {
+    padding: 12px 14px;
+    border: 1px solid #e3e3ed;
+    border-radius: 9px;
+    background: #fafaff;
+    min-width: 155px;
+    outline: none;
+    color: #44455a;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.filter-container select:focus {
+    border-color: #6254c7;
+}
+
+/* =========================
+   APPLICATION TABLE
+========================= */
+
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+th,
+td {
+    padding: 17px 16px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f5;
+    font-size: 13px;
+}
+
+th {
+    background: #f8f8fc;
+    color: #77788c;
+    font-weight: 650;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+td {
+    color: #44455a;
+}
+
+tbody tr {
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: #faf9ff;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================
+   STATUS BADGES
+========================= */
+
+.status {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.status.applied {
+    color: #3158a5;
+    background: #eaf0ff;
+}
+
+.status.interview {
+    color: #a36b00;
+    background: #fff4d9;
+}
+
+.status.offer {
+    color: #16834a;
+    background: #e5f8ed;
+}
+
+.status.rejected {
+    color: #c0392b;
+    background: #fff0f0;
+}
+
+/* =========================
+   EDIT AND DELETE BUTTONS
+========================= */
+
+.edit-btn,
+.delete-btn {
+    width: 34px;
+    height: 34px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 8px;
+    margin-right: 7px;
+    transition: 0.2s;
+}
+
+.edit-btn {
+    background: #eeedff;
+    color: #5145a5;
+}
+
+.edit-btn:hover {
+    background: #dcd9ff;
+}
+
+.delete-btn {
+    background: #fff0f0;
+    color: #d34444;
+}
+
+.delete-btn:hover {
+    background: #ffdede;
+}
+
+/* =========================
+   ADD / EDIT JOB FORM
+========================= */
+
+.form-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: #f5f6fc;
+}
+
+.form-card {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #eeeef5;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+.form-card h1 {
+    margin-top: 25px;
+    margin-bottom: 8px;
+    color: #25263b;
+}
+
+.form-card > p {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-card form button {
+    margin-top: 25px;
+}
+
+.back-link {
+    font-size: 14px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-content {
+        padding: 0 22px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 20px;
+    }
+
+    .nav-right {
+        gap: 10px;
+    }
+
+    .page-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .page-heading .add-btn {
+        width: 100%;
+    }
+
+    .filter-container {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .filter-container select {
+        width: 100%;
+    }
+
+    .applications-section {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-card {
+        padding: 25px;
+    }
+
+    .form-card {
+        padding: 22px;
+    }
+
+    .dashboard-content {
+        margin: 25px auto;
+        padding: 0 14px;
+    }
+
+    .navbar h2 {
+        font-size: 22px;
+    }
+
+    .nav-right span {
+        display: none;
+    }
+
+    .page-heading h1 {
+        font-size: 25px;
+    }
+
+    .applications-section {
+        padding: 16px;
+    }
+}
