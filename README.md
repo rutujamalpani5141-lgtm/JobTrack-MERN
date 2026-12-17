@@ -19,6 +19,12 @@ JobTrack provides a centralized dashboard where users can record job application
 - User-specific application data
 - Responsive user interface
 
+## 🌐 Live Demo
+
+- **Frontend:** https://job-track-mern-two.vercel.app/
+- **Backend API:** https://jobtrack-mern-ayhx.onrender.com/
+- **GitHub Repository:** https://github.com/rutujamalpani5141-lgtm/JobTrack-MERN
+
 ## Technology Stack
 
 **Frontend**
@@ -169,6 +175,33 @@ The following features have been manually tested:
 - Frontend production build
 
 
+## 📸 Application Screenshots
+
+JobTrack provides a clean, responsive, and user-friendly interface to manage job applications efficiently.
+
+### 1. 🔐 User Login
+Secure login page that allows registered users to access their personal job application dashboard.
+![Login Page](screenshots/login.png)
+
+### 2. 📝 User Registration
+New users can create an account using their name, email address, and password.
+![Registration Page](screenshots/register.png)
+
+
+### 3. 📊 Dashboard
+A centralized dashboard displaying application statistics, including total applications and their current statuses. Users can view, search, filter, edit, and delete job applications.
+![Dashboard](screenshots/dashboard.png)
+
+### 4. ➕ Add Job Application
+Users can add new job applications by entering company name, job position, location, job type, application status, application date, job link, and notes.
+![Add Job](screenshots/addjob.png)
+
+### 5. ✏️ Edit Job Application
+Users can update existing application details and keep their job search progress organized.
+![Display Job](screenshots/displayjob.png)
+
+### 6. 📱 Responsive Design
+The application provides a responsive layout for convenient access across desktop, tablet, and mobile devices.
 
 ## Future Enhancements
 
