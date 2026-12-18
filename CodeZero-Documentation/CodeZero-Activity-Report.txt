@@ -1,0 +1,223 @@
+CODEZERO ACTIVITY REPORT Project: JobTrack – Job Application Management
+System Technology: MERN Stack (MongoDB, Express.js, React.js, Node.js)
+AI Coding Assistant: CodeZero (connected through OpenRouter)
+
+1.  INTRODUCTION
+
+This report documents five CodeZero activities performed during the
+development and review of JobTrack, a full-stack MERN application for
+organizing and tracking job applications.
+
+CodeZero was used as an AI-assisted review tool to examine the
+repository architecture, authentication implementation, job CRUD and
+ownership logic, frontend implementation, and deployment readiness.
+
+The findings below reflect the reviews returned by CodeZero.
+Recommendations are recorded as suggestions and should not be
+interpreted as changes already implemented.
+
+------------------------------------------------------------------------
+
+ACTIVITY 1: REPOSITORY ARCHITECTURE AND SECURITY REVIEW
+
+Objective: Understand the overall project structure and identify
+potential architectural and security improvements.
+
+Prompt used: “Review my JobTrack MERN repository. Analyse the project
+structure, backend architecture, frontend architecture, authentication
+flow, database models and API routes. Identify any potential bugs,
+security issues or improvements. Do not modify any files. Give me a
+detailed review.”
+
+Areas reviewed: - Backend and frontend project structure. -
+Authentication flow, database models and API routes. - General security
+practices and possible improvements.
+
+Key findings: - Received an overview of the application’s repository
+structure and major components. - Potential improvement areas included
+token storage, CORS configuration, validation and error handling. - The
+review provided an initial architecture-level perspective. Its general
+observations were treated as suggestions for further checking.
+
+File changes: No files were modified.
+
+------------------------------------------------------------------------
+
+ACTIVITY 2: AUTHENTICATION IMPLEMENTATION REVIEW
+
+Objective: Review registration, login, password hashing, JWT handling
+and protected API routes.
+
+Prompt used: “Inspect the actual authentication implementation in: -
+backend/models/User.js - backend/controllers/authController.js -
+backend/middleware/authMiddleware.js - backend/routes/authRoutes.js
+
+Explain the registration process, password hashing, login process, JWT
+generation and protected routes.
+
+Identify security issues and improvements based only on the actual code.
+Mention relevant filenames. Do not modify any files.”
+
+Areas reviewed: - User registration and login flow. - Password hashing
+and password-field selection. - JWT generation, verification and
+protected routes.
+
+Key findings: - The review identified bcrypt password hashing with 12
+salt rounds. - The password field is excluded from ordinary user queries
+and explicitly selected for login verification. - JWT-based
+authentication and protected-route middleware are implemented. -
+Suggested improvements included startup validation for JWT
+configuration, authentication rate limiting and safer error handling.
+
+File changes: No files were modified.
+
+------------------------------------------------------------------------
+
+ACTIVITY 3: JOB CRUD AND DATA OWNERSHIP REVIEW
+
+Objective: Check job application CRUD operations, ownership enforcement,
+validation and error handling.
+
+Prompt used: “Inspect the actual implementation in: -
+backend/models/Job.js - backend/controllers/jobController.js -
+backend/routes/jobRoutes.js - backend/middleware/authMiddleware.js
+
+Explain how create, read, update and delete operations work.
+
+Check whether users can access or modify only their own job
+applications. Review validation, database queries and error handling.
+
+Identify issues supported by the actual code. Mention filenames. Do not
+modify any files.”
+
+Areas reviewed: - Create, read, update and delete operations. -
+User-to-job ownership checks. - Database queries, input validation and
+error handling.
+
+Key findings: - Job records are associated with the authenticated
+user. - Job retrieval is filtered by the current user’s ID. - Update and
+delete operations check both the job ID and user ID. - The update
+operation uses an allowed-field list rather than accepting arbitrary
+fields. - Suggested improvements included applied-date validation,
+job-link URL validation and more consistent error handling.
+
+File changes: No files were modified.
+
+------------------------------------------------------------------------
+
+ACTIVITY 4: FRONTEND IMPLEMENTATION REVIEW
+
+Objective: Review frontend authentication state, API integration,
+protected routes, dashboard and job management workflows.
+
+Prompt used: “Inspect the actual frontend implementation in: -
+frontend/src/context/AuthContext.jsx - frontend/src/services/api.js -
+frontend/src/App.jsx - frontend/src/pages/Dashboard.jsx -
+frontend/src/pages/AddJob.jsx - frontend/src/pages/EditJob.jsx -
+frontend/src/components/ProtectedRoute.jsx
+
+Review authentication state management, API integration, token handling,
+protected routes, CRUD operations, search, filters, error handling and
+responsive behaviour.
+
+Identify improvements supported by the actual code. Do not modify any
+files.”
+
+Areas reviewed: - React authentication context and local storage
+usage. - Axios API integration and token attachment. - Protected routes,
+dashboard, CRUD operations, search and filters.
+
+Key findings: - The Axios request interceptor attaches the bearer token
+to API requests when a token is present. - The application uses
+protected routes based on authentication state. - The dashboard supports
+searching and filtering job applications. - The review suggested
+improvements such as stronger loading and error states, pagination and
+handling expired authentication. - The CodeZero review noted that
+responsive behaviour could not be fully verified from the JSX files
+alone. Responsive layout was separately checked manually in the browser.
+
+File changes: No files were modified.
+
+------------------------------------------------------------------------
+
+ACTIVITY 5: FINAL QUALITY AND DEPLOYMENT-READINESS REVIEW
+
+Objective: Review project configuration, environment variables,
+security, dependencies, repository readiness, deployment configuration
+and README accuracy.
+
+Prompt used: “Perform a final quality and deployment-readiness review of
+my JobTrack MERN application.
+
+Inspect the actual project configuration files, package.json files,
+server.js, database configuration, environment variable examples,
+.gitignore, README.md and deployment-related configuration.
+
+Check: 1. Production build readiness. 2. Environment variable
+configuration. 3. Security and secret exposure risks. 4. Dependency and
+script configuration. 5. GitHub repository readiness. 6. Render and
+Vercel deployment configuration. 7. README accuracy and completeness.
+
+Identify only findings supported by actual files. Mention filenames and
+relevant code.
+
+Do not modify any files.”
+
+Areas reviewed: - Backend and frontend package configuration and
+scripts. - Environment variable examples, .gitignore and secret
+exposure. - Render and Vercel deployment configuration. - README
+structure, setup instructions and API documentation.
+
+Key findings: - The review found the backend and frontend deployment
+setup suitable for the existing Render and Vercel deployments. - The
+frontend reads VITE_API_URL, but a tracked frontend .env.example was not
+found in the inspected repository files. - backend/server.js uses cors()
+without an origin restriction. The review recommended restricting
+production origins to the deployed frontend. - Startup validation for
+required environment variables such as MONGO_URI and JWT_SECRET was not
+found. - Automated test scripts and a CI workflow were not found in the
+inspected configuration. - express-validator was listed as a backend
+dependency but was reported as unused in the reviewed controllers. - The
+README was reported as consistent with the inspected project structure
+and current setup.
+
+File changes: No files were modified.
+
+------------------------------------------------------------------------
+
+OVERALL ACTIVITY SUMMARY
+
+1.  Repository Architecture and Security Review - Completed
+2.  Authentication Implementation Review - Completed
+3.  Job CRUD and Data Ownership Review - Completed
+4.  Frontend Implementation Review - Completed
+5.  Final Quality and Deployment-Readiness Review - Completed
+
+------------------------------------------------------------------------
+
+PROJECT LINKS
+
+GitHub Repository:
+https://github.com/rutujamalpani5141-lgtm/JobTrack-MERN
+
+Live Frontend: https://job-track-mern-two.vercel.app/
+
+Backend API: https://jobtrack-mern-ayhx.onrender.com/
+
+------------------------------------------------------------------------
+
+CONCLUSION
+
+Five CodeZero review activities were completed for the JobTrack MERN
+application. The activities covered repository architecture,
+authentication, job CRUD and data ownership, frontend implementation,
+and final deployment readiness.
+
+The reviews helped identify areas for possible improvement in security,
+validation, error handling, configuration and testing.
+
+CodeZero was used as a review assistant. The prompts specified that
+project files must not be modified, and no files were modified during
+these five review activities. Recommendations in this report are
+recorded as findings or suggested improvements, not as changes already
+implemented.
